@@ -1,0 +1,28 @@
+{
+  "name": "crease",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fold one sheet of paper by hand. It remembers every fold.",
+  "author": "Priyanshu Mishra",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vite build --ssr src/room/check.mts --outDir .check --logLevel warn && node .check/check.js"
+  },
+  "dependencies": {
+    "react": "~19.3.1",
+    "react-dom": "~19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^5",
+    "typescript": "^5.9",
+    "vite": "^7"
+  }
+}
