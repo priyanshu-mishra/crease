@@ -2,6 +2,8 @@
 
 Fold one sheet of paper by hand, from the map fold used on a satellite to the base of the paper crane, or draw a crease pattern of your own.
 
+**[Open it in your browser](https://priyanshu-mishra.github.io/crease/)**
+
 ![Crease](docs/screenshot.jpg)
 
 ## How to use it
@@ -25,7 +27,9 @@ npm run dev
 
 ## Where things are
 
-Everything specific to it is in `src/room`. The page around it (`src/main.tsx`, `src/base.css`) is a thin frame.
+Everything specific to it is in `src/room`. The page around it (`src/main.tsx`, `src/base.css`) is a thin frame. [AGENTS.md](AGENTS.md) maps the files and gives the rules for changing them, and [LOG.md](LOG.md) records what changed and when.
+
+Every push to `main` runs the checks, builds the site and publishes it to GitHub Pages.
 
 ## Credits
 
